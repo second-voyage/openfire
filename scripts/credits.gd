@@ -7,7 +7,7 @@ extends RefCounted
 
 const FONT_LICENCE := "https://openfontlicense.org"
 const GPL_LICENCE := "https://www.gnu.org/licenses/gpl-3.0.html"
-const SOURCE := "https://github.com/return-fire/openfire"
+const SOURCE := "https://github.com/second-voyage/openfire"
 const GODOT_LICENCE := "https://godotengine.org/license"
 const ORIGINAL_TEAM := [
 	"Baron R. K. Von Wolfsheild — creator, designer, producer",

@@ -272,7 +272,7 @@ its own way out, and steers round the mines it sees (its own go off under it too
 arms); in a ceasefire (normal and hard) it moves its own flag to a better hiding place when one is in reach. It sees
 more than a player: every mine on the map, the enemy vehicle's health, and which of its own flag houses holds its flag.
 
-`addons/rendezvous` is a copy of the client from [godot-rendezvous](https://github.com/PetterRuud/godot-rendezvous)
+`addons/rendezvous` is a copy of the client from [godot-rendezvous](https://github.com/second-voyage/godot-rendezvous)
 (commit 21eac4d, MIT): copy the folder again to update it.
 
 Online, a host gets a code from the field radio (`Rendezvous`, `RENDEZVOUS_SERVER`, the godot-rendezvous Worker on
@@ -463,7 +463,7 @@ have that project.
 
    ## Pictures
 
-   ![Winter on Dawn Crossing](https://raw.githubusercontent.com/return-fire/openfire/v0.2.0/docs/images/winter.jpg)
+   ![Winter on Dawn Crossing](https://raw.githubusercontent.com/second-voyage/openfire/v0.2.0/docs/images/winter.jpg)
    ```
 
    In the release notes the workflow puts what follows the heading after the how-to-play lines, above GitHub's

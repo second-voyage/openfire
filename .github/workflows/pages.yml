@@ -1,4 +1,4 @@
-# The website (https://return-fire.github.io/openfire/): docs/index.html and its images, published as they are. This
+# The website (https://second-voyage.github.io/openfire/): docs/index.html and its images, published as they are. This
 # replaces GitHub's built-in "pages build and deployment" (Jekyll, whose actions still target Node 20); the page is
 # plain HTML, so nothing needs building. Pull requests that touch it only check the upload; main publishes.
 name: Pages

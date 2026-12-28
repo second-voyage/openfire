@@ -2,7 +2,7 @@
   "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
   "format": 1,
   "name": "Open Fire",
-  "repo": "return-fire/openfire",
+  "repo": "second-voyage/openfire",
   "inputs": [
     {
       "id": "game",

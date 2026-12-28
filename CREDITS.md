@@ -13,7 +13,7 @@ Credits screen shows its licence text.
 
 ## Online
 
-Online play by code goes through [godot-rendezvous](https://github.com/PetterRuud/godot-rendezvous) (`addons/rendezvous`,
+Online play by code goes through [godot-rendezvous](https://github.com/second-voyage/godot-rendezvous) (`addons/rendezvous`,
 MIT, copyright 2026 PetterRuud) and Godot's [webrtc-native](https://github.com/godotengine/webrtc-native) extension
 1.2.2 (MIT, copyright 2018 Godot Engine), which ships as a library beside the program and contains:
 

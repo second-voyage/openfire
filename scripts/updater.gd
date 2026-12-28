@@ -20,7 +20,7 @@ signal failed(why: String)
 ## The new files are in place; `restart` starts them.
 signal installed
 
-const REPO := "return-fire/openfire"
+const REPO := "second-voyage/openfire"
 const LATEST := "https://api.github.com/repos/%s/releases/latest" % REPO
 const PAGE := "https://github.com/%s/releases/latest" % REPO
 const HEADERS := ["User-Agent: OpenFire-updater", "Accept: application/vnd.github+json", "X-GitHub-Api-Version: 2022-11-28"]

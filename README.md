@@ -63,7 +63,7 @@ Fire.
 
 ## Get it
 
-Download a build for Windows, macOS or Linux from the [Releases](https://github.com/return-fire/openfire/releases) page
+Download a build for Windows, macOS or Linux from the [Releases](https://github.com/second-voyage/openfire/releases) page
 and unzip it.
 
 - **Windows:** run `RFire.exe`. Placed in (or next to) an installed Return Fire, it finds the files by itself.
@@ -124,7 +124,7 @@ controller 1 and player 2 controller 2.
 
 No port forwarding: the field radio introduces the two computers, which then link directly, or through a relay when
 a router won't allow that. The field radio is our own small service on Cloudflare
-([godot-rendezvous](https://github.com/PetterRuud/godot-rendezvous)); it sees the two computers' IP addresses to
+([godot-rendezvous](https://github.com/second-voyage/godot-rendezvous)); it sees the two computers' IP addresses to
 link them, and keeps nothing after the game starts. Without the internet, the host's lobby shows this computer's
 addresses instead: the other player types one under "Or an address on your network" (UDP port 24680, same network).
 Allow the game through the firewall when asked.
